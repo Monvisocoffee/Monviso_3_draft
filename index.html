@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monviso · Bozze del sito</title>
+<meta name="claude:search" content="Pagina indice con tre proposte di landing page per una caffetteria specialty. Ogni proposta ha una scheda con foto, palette di colori, descrizione e un link per aprirla. Stile scuro con logo a linea color crema.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* VOICE: calma, da bottega; una vetrina delle proposte
+   IDEA: l'insegna del locale, con tre "cartellini" appesi
+   PICTURE: il logo crema su bruno, poi una foto per ogni bozza
+   COLOUR and TYPE: bruno #241410, crema #F3EADB, rame #E2B48A; Josefin Sans + Inter
+   LAYOUT: logo e titolo centrati, tre schede in griglia che si impilano su telefono */
+:root{color-scheme:dark;--bg:#241410;--card:#2E1B15;--line:#4A3228;--ink:#F3EADB;--soft:#D3C3AE;--acc:#E2B48A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.lbl,.btn{font-family:'Josefin Sans',sans-serif}
+.top{max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) max(5vw,16px) 48px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px}
+.top img{width:min(300px,70%);height:auto}
+.rule{width:64px;height:1px;background:#C98B5A}
+h1{margin:0;font-weight:300;font-size:clamp(32px,4.4vw,52px);line-height:1.08;text-wrap:balance}
+.top p{margin:0;max-width:600px;color:var(--soft);font-size:17px}
+.grid{max-width:1240px;margin:0 auto;padding:16px max(5vw,16px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;color:inherit;text-decoration:none;transition:transform .25s,border-color .25s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--acc);outline:none}
+.card img{display:block;width:100%;height:240px;object-fit:cover}
+.body{padding:28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.lbl{margin:0;color:var(--acc);font-size:15px}
+h2{margin:0;font-weight:400;font-size:28px;line-height:1.1}
+.body p{margin:0;color:var(--soft)}
+.sw{display:flex;gap:8px}
+.sw span{width:28px;height:28px;border-radius:50%;border:1px solid rgba(243,234,219,.35)}
+.btn{margin-top:auto;align-self:flex-start;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;padding:14px 24px;border-radius:999px}
+footer{border-top:1px solid #3E2820;text-align:center;padding:28px 16px;color:#BCA993;font-size:14px}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<img src="images/logo-crema.png" alt="Monviso, Italian Coffee Factory">
+<div class="rule"></div>
+<h1>Tre proposte per il sito di Monviso Coffee Factory</h1>
+<p>Bozze della landing page del primo specialty coffee di Alba. Aprile una per una e scegli la direzione da sviluppare. I campi tra parentesi quadre sono da completare.</p>
+</header>
+
+<main class="grid">
+<a class="card" href="bozza-1-insegna.html">
+<img src="images/logo-crema.png" alt="" style="background:#241410;object-fit:contain;padding:40px">
+<div class="body">
+<p class="lbl">Bozza 1</p>
+<h2>Insegna</h2>
+<p>Fondo bruno scuro e logo crema, come l'insegna del locale. Caratteri sottili e geometrici che richiamano il lettering. La più elegante.</p>
+<div class="sw" aria-label="Palette: bruno, crema, rame"><span style="background:#241410"></span><span style="background:#F3EADB"></span><span style="background:#E2B48A"></span></div>
+<span class="btn">Apri la bozza</span>
+</div>
+</a>
+
+<a class="card" href="bozza-2-kraft.html">
+<img src="images/sacchetto.jpg" alt="">
+<div class="body">
+<p class="lbl">Bozza 2</p>
+<h2>Kraft</h2>
+<p>Colori della carta da pacchi, scritte a macchina e cornici a timbro, come il sacchetto del caffè. Con listino in stile scontrino.</p>
+<div class="sw" aria-label="Palette: kraft, carta, bruno"><span style="background:#DCC7A2"></span><span style="background:#F4EBDA"></span><span style="background:#2B1A12"></span></div>
+<span class="btn">Apri la bozza</span>
+</div>
+</a>
+
+<a class="card" href="bozza-3-cortile.html">
+<img src="images/esterno.jpg" alt="">
+<div class="body">
+<p class="lbl">Bozza 3</p>
+<h2>Cortile</h2>
+<p>Si apre con la foto del dehors a tutta pagina. Terracotta e verde salvia presi dalle foto, titoli in serif. La più calda.</p>
+<div class="sw" aria-label="Palette: terracotta, salvia, crema"><span style="background:#9A4331"></span><span style="background:#56643F"></span><span style="background:#FBF4EA"></span></div>
+<span class="btn">Apri la bozza</span>
+</div>
+</a>
+</main>
+
+<footer>Monviso Coffee Factory · Alba · bozze di lavoro, dicembre 2026</footer>
+</body>
+</html>
